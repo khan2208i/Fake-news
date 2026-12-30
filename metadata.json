@@ -1,0 +1,6 @@
+{
+  "name": "TruthTrack AI",
+  "description": "AI-powered fake news detection, evidence verification, media analysis, and investigation tracking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
